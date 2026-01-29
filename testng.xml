@@ -1,0 +1,8 @@
+
+<suite name="Cucumber Extent Suite">
+<test name = "Generate Extent Report">
+<classes>
+<class name="com.training.demo.runner.RunCucumberTest"/>
+</classes>
+</test>
+</suite>

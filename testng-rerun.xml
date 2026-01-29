@@ -1,0 +1,8 @@
+
+<suite name="Cucumber Extent Suite">
+<test name = "Rerun Failed Only">
+<classes>
+<class name="com.training.demo.runner.RunCucumberFailedTest"/>
+</classes>
+</test>
+</suite>
